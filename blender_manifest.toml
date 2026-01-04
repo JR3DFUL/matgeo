@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "matgeo"
+name = "MatGeo"
+version = "1.0.0"
+tagline = "Convert Materials to Geometry Nodes"
+maintainer = "JR3DFUL"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+tags = ["Material", "Geometry Nodes", "Node"]
